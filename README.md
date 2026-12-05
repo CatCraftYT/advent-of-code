@@ -1,4 +1,10 @@
-# Advent of Code
-This repository contains all of my solutions to [Advent of Code](https://adventofcode.com).
-Each year is in its own branch. The first AoC I did was 2024.
-Currently all solutions written in Haskell (cool language!).
+# Advent of Code 2026
+This repository contains all of my solutions to [Advent of Code 2026](https://adventofcode.com/2026).
+This time using stack, since Cabal is annoying.
+
+## Unsolved
+None so far &#128526;
+
+## Running
+You should just be able to use `stack run` followed by the day and part number (e.g. `stack run day1-2`).
+You can find the `stack` tool [here](https://docs.haskellstack.org/en/stable/).

@@ -1,0 +1,38 @@
+name:                aoc2026
+version:             0.1.0.0
+github:              "CatCraftYT/advent-of-code"
+license:             "AGPL-3.0-or-later"
+author:              "catcraft"
+maintainer:          "example@example.com"
+copyright:           "2026 catcraft"
+
+extra-source-files:
+- README.md
+
+description:         Refer to README.
+
+# Common dependencies
+dependencies:
+- base >= 4.7 && < 5
+- containers >= 0.7
+
+ghc-options:
+- -Wall
+- -Wcompat
+- -Widentities
+- -Wincomplete-record-updates
+- -Wincomplete-uni-patterns
+- -Wmissing-home-modules
+- -Wpartial-fields
+- -Wredundant-constraints
+
+library:
+  source-dirs: solutions
+
+executables:
+  day1-1:
+    main:                day1-1.hs
+    source-dirs:         solutions
+    ghc-options: []
+    dependencies:
+    - aoc2026

@@ -1,2 +1,4 @@
 inputs/
 *.out
+.stack-work/
+*.cabal
