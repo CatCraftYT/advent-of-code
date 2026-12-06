@@ -72,3 +72,9 @@ executables:
     ghc-options: []
     dependencies:
     - aoc2026
+  day4-2:
+    main:                day4-2.hs
+    source-dirs:         solutions
+    ghc-options: []
+    dependencies:
+    - aoc2026
