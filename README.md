@@ -3,7 +3,7 @@ This repository contains all of my solutions to [Advent of Code 2026](https://ad
 This time using stack, since Cabal is annoying.
 
 ## Unsolved
-None so far &#128526;
+- Day 7 (part 2)
 
 ## Running
 You should just be able to use `stack run` followed by the day and part number (e.g. `stack run day1-2`).

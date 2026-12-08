@@ -108,3 +108,9 @@ executables:
     ghc-options: []
     dependencies:
     - aoc2026
+  day8-1:
+    main:                day8-1.hs
+    source-dirs:         solutions
+    ghc-options: []
+    dependencies:
+    - aoc2026
