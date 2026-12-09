@@ -4,6 +4,7 @@ This time using stack, since Cabal is annoying.
 
 ## Unsolved
 - Day 7 (part 2)
+- Day 8 (part 2)
 
 ## Running
 You should just be able to use `stack run` followed by the day and part number (e.g. `stack run day1-2`).
