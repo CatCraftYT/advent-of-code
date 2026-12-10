@@ -121,3 +121,9 @@ executables:
     dependencies:
     - aoc2026
     - array >= 0.5.8.0
+  day10-1:
+    main:                day10-1.hs
+    source-dirs:         solutions
+    ghc-options: []
+    dependencies:
+    - aoc2026
